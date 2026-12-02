@@ -26,7 +26,6 @@ I enjoy exploring how things work, solving problems, experimenting with new tool
 
 My focus is on learning through building and developing skills that help create useful, intelligent applications.
 
-```python
 class HarshalDafe:
     def __init__(self):
         self.name = "Harshal Dafe"
@@ -54,7 +53,6 @@ class HarshalDafe:
 
 me = HarshalDafe()
 print(me.motto())
-```
 
 ---
 
