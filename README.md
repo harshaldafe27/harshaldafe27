@@ -98,45 +98,6 @@ print(me.motto())
 
 ---
 
-## `github_analytics` 📊
-
-<div align="center">
-
-<img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=harshaldafe27&theme=tokyonight&hide_border=true&background=0D1117" />
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=harshaldafe27&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&langs_count=8" />
-
-</div>
-
----
-
-## `contribution_graph` 📈
-
-<div align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=harshaldafe27&theme=tokyo-night&hide_border=true&bg_color=0D1117&area=true" />
-</div>
-
----
-
-## `github_trophies` 🏆
-
-<div align="center">
-  <img width="100%" src="https://github-profile-trophy.vercel.app/?username=harshaldafe27&theme=algolia&no-frame=true&no-bg=true&margin-w=5&row=1" />
-</div>
-
----
-
-## `contribution_snake` 🐍
-
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/harshaldafe27/harshaldafe27/output/github-contribution-grid-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/harshaldafe27/harshaldafe27/output/github-contribution-grid-snake.svg" />
-    <img alt="GitHub contribution snake animation" src="https://raw.githubusercontent.com/harshaldafe27/harshaldafe27/output/github-contribution-grid-snake.svg" />
-  </picture>
-</div>
-
----
-
 ## `connect_with_me` 🌐
 
 <div align="center">
