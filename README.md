@@ -106,7 +106,7 @@ print(me.motto())
   <tr>
     <td>
       <h3>Campus Event Management System</h3>
-      <p>A full-stack college event management platform supporting Student, Admin, and Principal roles</p>
+      <p>A full-stack college event management platform supporting Student, Admin, and Principal roles.</p>
       <p>
         <img src="https://img.shields.io/badge/React-18-61DAFB?style=for-the-badge&logo=react&logoColor=white" alt="React" />
         <img src="https://img.shields.io/badge/Node.js-18+-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
@@ -116,6 +116,26 @@ print(me.motto())
         <img src="https://img.shields.io/badge/TailwindCSS-3-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind" />
       </p>
       <a href="https://github.com/harshaldafe27/Campus-Event-Managemet-System">GitHub Repository ↗</a>
+    </td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <td>
+      <h3>Online Examination System</h3>
+      <p>A full-stack web application that lets institutions conduct and manage assessments entirely through the browser.</p>
+      <p>
+        <img src="https://img.shields.io/badge/REACT-19-61DAFB?style=for-the-badge&logo=react&logoColor=black" alt="Read.js">
+        <img src="https://img.shields.io/badge/NODE.JS-18+-5FA04E?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js">
+        <img src="https://img.shields.io/badge/EXPRESS-4-000000?style=for-the-badge&logo=express&logoColor=white" alt"Express">
+        <img src="https://img.shields.io/badge/TYPESCRIPT-5-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt"TypeScript">
+        <img src="https://img.shields.io/badge/MONGODB-7-47A248?style=for-the-badge&logo=mongodb&logoColor=white" alt"MongoDB">
+        <img src="https://img.shields.io/badge/MYSQL-8-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt"MySQL">
+        <img src="https://img.shields.io/badge/TAILWINDCSS-4-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" alt"TaiwindCSS">
+        <img src="https://img.shields.io/badge/VITE-6-646CFF?style=for-the-badge&logo=vite&logoColor=white" alt"Vite">
+      </p>
+      <a href="https://github.com/harshaldafe27/Online-Examination-System">GitHub Repository ↗</a>
     </td>
   </tr>
 </table>
