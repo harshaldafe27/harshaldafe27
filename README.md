@@ -1,10 +1,3 @@
-<!-- ==================== HEADER IMAGE ==================== -->
-<div align="center">
-  <img src="assets/header-sunset.jpg" width="100%" alt="Sunset landscape photographed by Harshal Dafe" />
-</div>
-
----
-
 <!-- ==================== HERO ==================== -->
 <div align="center">
   <h1>HARSHAL DAFE</h1>
