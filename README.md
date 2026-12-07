@@ -10,13 +10,13 @@
   <h1>HARSHAL DAFE</h1>
   <h3>STUDENT BACKEND DEVELOPER | AI-ENABLED BACKEND</h3>
   <p>Think deeply. Code intelligently. Build something useful.</p>
-  <p>⌁ <a href="https://github.com/harshaldafe27">GITHUB PROFILE</a> · INDIA</p>
+  <p><a href="https://github.com/harshaldafe27">GITHUB PROFILE</a> · INDIA</p>
   <h3>EAT · SLEEP · CODE · REPEAT</h3>
 </div>
 
 ---
 
-## `whoami` 👨‍💻
+## `whoami`
 
 I'm **Harshal Dafe**, a student and developer interested in Artificial Intelligence, backend engineering, and modern web technologies.
 
@@ -24,7 +24,7 @@ I enjoy exploring how things work, solving problems, experimenting with new tool
 
 My focus is on learning through building and developing skills that help create useful, intelligent applications.
 
-```python
+<!-- ```python
 class HarshalDafe:
     def __init__(self):
         self.name = "Harshal Dafe"
@@ -52,19 +52,19 @@ class HarshalDafe:
 
 me = HarshalDafe()
 print(me.motto())
-```
+``` -->
 
 ---
 
-## `what_im_doing` 🚀
+## `what_im_doing`
 
-- 🔭 **Building:** Exploring AI-enabled applications and backend systems.
-- 🌱 **Learning:** Exploring AI integrations and backend development with FastAPI, LangChain, and LangGraph.
-- 👯 **Collaboration:** Interested in AI, backend, and open-source projects.
-- 🤝 **Looking for:** Opportunities to learn from developers and contribute to meaningful projects.
-- 💬 **Ask me about:** JavaScript, React.js, Node.js, backend development, AI integrations, and Python for DSA practice.
-- 📫 **Connect:** [GitHub](https://github.com/harshaldafe27)
-- ⚡ **Fun fact:** I enjoy exploring how AI can transform ordinary applications into intelligent systems.
+- **Building:** Exploring AI-enabled applications and backend systems.
+- **Learning:** Exploring AI integrations and backend development with FastAPI, LangChain, and LangGraph.
+- **Collaboration:** Interested in AI, backend, and open-source projects.
+- **Looking for:** Opportunities to learn from developers and contribute to meaningful projects.
+- **Ask me about:** JavaScript, React.js, Node.js, backend development, AI integrations, and Python for DSA practice.
+- **Connect:** [GitHub](https://github.com/harshaldafe27)
+- **Fun fact:** I enjoy exploring how AI can transform ordinary applications into intelligent systems.
 
 ---
 
