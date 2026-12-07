@@ -143,15 +143,15 @@ print(me.motto())
 <table>
   <tr>
     <td>
-      <h3>YouTube Video Summarizer</h3>
-      <p>A full-stack application that transcribes YouTube videos and generates structured AI summaries, key points, and takeaways.</p>
+      <h3>AI Powered Placement ATS</h3>
+      <p>AI Placement Copilot is a dual-role career intelligence platform that connects job seekers with the right opportunities using the power of generative AI</p>
       <p>
-        <img src="https://img.shields.io/badge/React-0B2333?style=flat-square&labelColor=15546A" alt="React" />
-        <img src="https://img.shields.io/badge/Vite-0B2333?style=flat-square&labelColor=15546A" alt="Vite" />
-        <img src="https://img.shields.io/badge/Node.js-0B2333?style=flat-square&labelColor=15546A" alt="Node.js" />
-        <img src="https://img.shields.io/badge/Express-0B2333?style=flat-square&labelColor=15546A" alt="Express" />
-        <img src="https://img.shields.io/badge/Google%20Gemini-0B2333?style=flat-square&labelColor=15546A" alt="Google Gemini" />
-        <img src="https://img.shields.io/badge/Docker-0B2333?style=flat-square&labelColor=15546A" alt="Docker" />
+        <img src="https://img.shields.io/badge/🤖_AI-Google_Gemini-4285F4?style=for-the-badge" />
+        <img src="https://img.shields.io/badge/⚛️_Frontend-React_19_·_TypeScript-61DAFB?style=for-the-badge" />
+        <img src="https://img.shields.io/badge/⚡_Build-Vite_6-646CFF?style=for-the-badge" />
+        <img src="https://img.shields.io/badge/🖥️_Backend-Express.js-5d7c5d?style=for-the-badge" />
+        <img src="https://img.shields.io/badge/🎨_Styling-Tailwind_CSS_v4-06B6D4?style=for-the-badge" />
+        <img src="https://img.shields.io/badge/📊_Charts-Recharts-FF6B6B?style=for-the-badge" />
       </p>
       <a href="https://github.com/harshaldafe27/YouTube-Video-Summarizer">GitHub Repository ↗</a>
     </td>
