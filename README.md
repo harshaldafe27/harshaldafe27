@@ -19,9 +19,7 @@
 ## `whoami`
 
 I'm **Harshal Dafe**, a student and developer interested in Artificial Intelligence, backend engineering, and modern web technologies.
-
 I enjoy exploring how things work, solving problems, experimenting with new tools, and turning ideas into practical projects.
-
 My focus is on learning through building and developing skills that help create useful, intelligent applications.
 
 <!-- ```python
@@ -103,6 +101,24 @@ print(me.motto())
 ---
 
 ## Featured Projects
+
+<table>
+  <tr>
+    <td>
+      <h3>Campus Event Management System</h3>
+      <p>A full-stack college event management platform supporting Student, Admin, and Principal roles</p>
+      <p>
+        <img src="https://img.shields.io/badge/React-18-61DAFB?style=for-the-badge&logo=react&logoColor=white" alt="React" />
+        <img src="https://img.shields.io/badge/Node.js-18+-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
+        <img src="https://img.shields.io/badge/Firebase-Firestore-FFCA28?style=for-the-badge&logo=firebase&logoColor=black" alt="Firebase" />
+        <img src="https://img.shields.io/badge/Socket.io-4-010101?style=for-the-badge&logo=socketdotio&logoColor=white" alt="Socket.io" />
+        <img src="https://img.shields.io/badge/Razorpay-Payments-02042B?style=for-the-badge&logo=razorpay&logoColor=white" alt="Razorpay" />
+        <img src="https://img.shields.io/badge/TailwindCSS-3-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind" />
+      </p>
+      <a href="https://github.com/harshaldafe27/Campus-Event-Managemet-System">GitHub Repository ↗</a>
+    </td>
+  </tr>
+</table>
 
 <table>
   <tr>
