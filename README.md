@@ -1,19 +1,17 @@
-<!-- ==================== HEADER ==================== -->
-
+<!-- ==================== HEADER IMAGE ==================== -->
 <div align="center">
+  <img src="assets/header-sunset.jpg" width="100%" alt="Sunset landscape photographed by Harshal Dafe" />
+</div>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:080808,40:172554,75:0891B2,100:7C3AED&text=HARSHAL%20DAFE&fontSize=52&fontColor=FFFFFF&fontAlignY=38&animation=fadeIn&desc=AI%20%7C%20Backend%20Development%20%7C%20Problem%20Solving&descAlignY=60&descSize=17" />
+---
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=2800&pause=900&color=22D3EE&center=true&vCenter=true&width=750&lines=Hi%2C+I'm+Harshal+Dafe;Python+%7C+AI+%7C+DSA;FastAPI+%7C+LangChain+%7C+LangGraph;React.js+%7C+Node.js+%7C+JavaScript;Building+AI-Powered+Backends;Learn.+Build.+Experiment.+Repeat." alt="Typing SVG" />
-
-<br/>
-
-<a href="https://github.com/harshaldafe27">
-  <img src="https://img.shields.io/badge/GitHub-harshaldafe27-181717?style=for-the-badge&logo=github" />
-</a>
-<img src="https://img.shields.io/badge/Location-India-138808?style=for-the-badge&logo=googlemaps&logoColor=white" />
-<img src="https://komarev.com/ghpvc/?username=harshaldafe27&style=for-the-badge&color=0891B2&label=PROFILE+VIEWS" />
-
+<!-- ==================== HERO ==================== -->
+<div align="center">
+  <h1>HARSHAL DAFE</h1>
+  <h3>STUDENT BACKEND DEVELOPER | AI-ENABLED BACKEND</h3>
+  <p>Think deeply. Code intelligently. Build something useful.</p>
+  <p>⌁ <a href="https://github.com/harshaldafe27">GITHUB PROFILE</a> · INDIA</p>
+  <h3>EAT · SLEEP · CODE · REPEAT</h3>
 </div>
 
 ---
@@ -31,7 +29,7 @@ class HarshalDafe:
     def __init__(self):
         self.name = "Harshal Dafe"
         self.username = "harshaldafe27"
-        self.role = "Student & Developer"
+        self.role = "Student Backend Developer"
         self.location = "India"
         self.interests = [
             "Artificial Intelligence",
@@ -41,11 +39,11 @@ class HarshalDafe:
             "Problem Solving",
         ]
         self.current_focus = [
-            "Python",
+            "AI-enabled backend development",
             "FastAPI",
             "LangChain",
             "LangGraph",
-            "AI-powered applications",
+            "MERN stack",
         ]
 
     def motto(self):
@@ -60,99 +58,91 @@ print(me.motto())
 
 ## `what_im_doing` 🚀
 
-- 🔭 **Building:** Exploring AI-powered applications and backend systems.
-- 🌱 **Learning:** Python for AI and DSA, FastAPI, LangChain, and LangGraph.
-- 👯 **Collaboration:** Interested in AI, Python, backend, and open-source projects.
+- 🔭 **Building:** Exploring AI-enabled applications and backend systems.
+- 🌱 **Learning:** Exploring AI integrations and backend development with FastAPI, LangChain, and LangGraph.
+- 👯 **Collaboration:** Interested in AI, backend, and open-source projects.
 - 🤝 **Looking for:** Opportunities to learn from developers and contribute to meaningful projects.
-- 💬 **Ask me about:** Python, AI, DSA, FastAPI, LangChain, LangGraph, JavaScript, React.js, and Node.js.
+- 💬 **Ask me about:** JavaScript, React.js, Node.js, backend development, AI integrations, and Python for DSA practice.
 - 📫 **Connect:** [GitHub](https://github.com/harshaldafe27)
 - ⚡ **Fun fact:** I enjoy exploring how AI can transform ordinary applications into intelligent systems.
 
 ---
 
-## `tech_stack` ⚙️
-
-### Programming Languages
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=python,js,html,css&theme=dark" />
-</p>
-
-### AI & Backend Development
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=fastapi,nodejs&theme=dark" />
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=chainlink&logoColor=white" />
-  <img src="https://img.shields.io/badge/LangGraph-20232A?style=for-the-badge&logo=graphql&logoColor=white" />
-  <img src="https://img.shields.io/badge/AI%20Powered%20Backends-7C3AED?style=for-the-badge&logo=openai&logoColor=white" />
-</p>
-
-### Frontend & Development Tools
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=react,nodejs,git,github,vscode,linux&theme=dark" />
-</p>
-
----
-
-## `github_analytics` 📊
+## Skills
 
 <div align="center">
-
-<img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=harshaldafe27&theme=tokyonight&hide_border=true&background=0D1117" />
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=harshaldafe27&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&langs_count=8" />
-
+  <table>
+    <tr>
+      <td align="center"><img src="https://img.shields.io/badge/Python-0B2333?style=for-the-badge&labelColor=15546A" alt="Python" /></td>
+      <td align="center"><img src="https://img.shields.io/badge/JavaScript-0B2333?style=for-the-badge&labelColor=15546A" alt="JavaScript" /></td>
+      <td align="center"><img src="https://img.shields.io/badge/HTML5-0B2333?style=for-the-badge&labelColor=15546A" alt="HTML5" /></td>
+    </tr>
+    <tr>
+      <td align="center"><img src="https://img.shields.io/badge/CSS3-0B2333?style=for-the-badge&labelColor=15546A" alt="CSS3" /></td>
+      <td align="center"><img src="https://img.shields.io/badge/FastAPI-0B2333?style=for-the-badge&labelColor=15546A" alt="FastAPI" /></td>
+      <td align="center"><img src="https://img.shields.io/badge/Node.js-0B2333?style=for-the-badge&labelColor=15546A" alt="Node.js" /></td>
+    </tr>
+    <tr>
+      <td align="center"><img src="https://img.shields.io/badge/LangChain-0B2333?style=for-the-badge&labelColor=15546A" alt="LangChain" /></td>
+      <td align="center"><img src="https://img.shields.io/badge/LangGraph-0B2333?style=for-the-badge&labelColor=15546A" alt="LangGraph" /></td>
+      <td align="center"><img src="https://img.shields.io/badge/React.js-0B2333?style=for-the-badge&labelColor=15546A" alt="React.js" /></td>
+    </tr>
+    <tr>
+      <td align="center"><img src="https://img.shields.io/badge/Git-0B2333?style=for-the-badge&labelColor=15546A" alt="Git" /></td>
+      <td align="center"><img src="https://img.shields.io/badge/GitHub-0B2333?style=for-the-badge&labelColor=15546A" alt="GitHub" /></td>
+      <td align="center"><img src="https://img.shields.io/badge/VS%20Code-0B2333?style=for-the-badge&labelColor=15546A" alt="VS Code" /></td>
+    </tr>
+    <tr>
+      <td align="center"><img src="https://img.shields.io/badge/Linux-0B2333?style=for-the-badge&labelColor=15546A" alt="Linux" /></td>
+      <td></td>
+      <td></td>
+    </tr>
+  </table>
 </div>
 
 ---
 
-## `contribution_graph` 📈
+## Featured Projects
 
-<div align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=harshaldafe27&theme=tokyo-night&hide_border=true&bg_color=0D1117&area=true" />
-</div>
-
----
-
-## `github_trophies` 🏆
-
-<div align="center">
-  <img width="100%" src="https://github-profile-trophy.vercel.app/?username=harshaldafe27&theme=algolia&no-frame=true&no-bg=true&margin-w=5&row=1" />
-</div>
-
----
-
-## `contribution_snake` 🐍
-
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/harshaldafe27/harshaldafe27/output/github-contribution-grid-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/harshaldafe27/harshaldafe27/output/github-contribution-grid-snake.svg" />
-    <img alt="GitHub contribution snake animation" src="https://raw.githubusercontent.com/harshaldafe27/harshaldafe27/output/github-contribution-grid-snake.svg" />
-  </picture>
-</div>
+<table>
+  <tr>
+    <td>
+      <h3>YouTube Video Summarizer</h3>
+      <p>A full-stack application that transcribes YouTube videos and generates structured AI summaries, key points, and takeaways.</p>
+      <p>
+        <img src="https://img.shields.io/badge/React-0B2333?style=flat-square&labelColor=15546A" alt="React" />
+        <img src="https://img.shields.io/badge/Vite-0B2333?style=flat-square&labelColor=15546A" alt="Vite" />
+        <img src="https://img.shields.io/badge/Node.js-0B2333?style=flat-square&labelColor=15546A" alt="Node.js" />
+        <img src="https://img.shields.io/badge/Express-0B2333?style=flat-square&labelColor=15546A" alt="Express" />
+        <img src="https://img.shields.io/badge/Google%20Gemini-0B2333?style=flat-square&labelColor=15546A" alt="Google Gemini" />
+        <img src="https://img.shields.io/badge/Docker-0B2333?style=flat-square&labelColor=15546A" alt="Docker" />
+      </p>
+      <a href="https://github.com/harshaldafe27/YouTube-Video-Summarizer">GitHub Repository ↗</a>
+    </td>
+  </tr>
+</table>
 
 ---
 
-## `connect_with_me` 🌐
+## Connect With Me
 
 <div align="center">
+  <h3>LET'S CONNECT</h3>
+  <p>Have an idea? Let's build something.</p>
   <a href="https://github.com/harshaldafe27">
-    <img src="https://img.shields.io/badge/GitHub-Follow%20Me-181717?style=for-the-badge&logo=github" />
+    <img src="https://img.shields.io/badge/GitHub-Explore%20my%20work-0B2333?style=for-the-badge&logo=github&logoColor=67E8F9&labelColor=15546A" alt="GitHub" />
   </a>
 </div>
 
+<!-- Add your LinkedIn, email, and portfolio links here when you are ready to share them. -->
+
 ---
 
+<!-- ==================== FOOTER ==================== -->
 <div align="center">
-
-### A little progress every day adds up to big results.
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=17&duration=2500&pause=1000&color=22D3EE&center=true&vCenter=true&width=550&lines=Think+Deeply.;Code+Intelligently.;Build+Something+Useful.;Never+Stop+Learning." />
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:7C3AED,50:0891B2,100:080808&height=120&section=footer" />
-
+  <h2>THANKS FOR VISITING!</h2>
+  <p>Keep learning. Keep building. Keep exploring.</p>
+  <p><sub>DESIGNED & BUILT BY HARSHAL DAFE</sub></p>
+  <p><sub>© 2026 · ALL RIGHTS RESERVED</sub></p>
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:071A2C,50:0E7490,100:06B6D4&height=110&section=footer" alt="Static cyan footer wave" />
 </div>
